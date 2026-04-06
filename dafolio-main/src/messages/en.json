@@ -1,0 +1,55 @@
+{
+ "nav": {
+  "home": "Home",
+  "projects": "Our Projects",
+  "pricing": "Service Rates",
+  "contact": "Contact Us"
+},
+  "hero": {
+    "title": "Sustainable Residential Living",
+    "desc1": "Built for a grener future",
+    "desc2": "A solar-powered home crafted with eco-conscious materials and energy-saving solutions. "
+  },
+  "about": {
+    "title_part1": "An architect is a professional who designs buildings and structures. They create drawings, work with",
+    "title_part2": " clients, and supervise construction. Combining aesthetics, functionality, and safety is essential. Creativity, responsibility, and attention to detail are always necessary qualities in this profession"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "description": "Whether you have a question, a project in mind, or just want to discuss sustainability, feel free to reach out.",
+    "placeholderName": "Full name",
+    "placeholderEmail": "Email",
+    "placeholderPhone": "Phone number",
+    "placeholderProject": "Project type",
+    "placeholderMessage": "Your message",
+    "submit": "Submit",
+    "ChildsRoom": "Child's room",
+    "Commercial": "Commercial",
+    "Bedroom": "Bedroom"
+  },
+  "footer": {
+    "title": "Let’s Discuss!",
+    "bookCall": "Book a Call",
+    "callUs": "Call Us",
+    "email": "Email",
+    "address": "Address",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "rights": "All Rights Reserved",
+    "nav": {
+      "about": "About",
+      "work": "Our Work",
+      "design": "Sustainable Design",
+      "materials": "Materials & Innovation"
+    }
+  },
+  "projects_page": {
+    "title": "Our Projects",
+    "search_placeholder": "Search projects...",
+    "all_categories": "All Categories",
+    "view_project": "View Project",
+    "no_projects": "No projects found",
+    "filter_by": "Filter by type"
+  }
+}

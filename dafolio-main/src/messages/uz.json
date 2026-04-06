@@ -1,0 +1,47 @@
+{
+  "nav": {
+  "home": "Bosh sahifa",
+  "projects": "Bizning Loyihalar",
+  "pricing": "Xizmat Narxlari",
+  "contact": "Bog‘lanish"
+},
+  "hero": {
+    "title": "Barqaror turar joy hayoti",
+    "desc1": "Yashilroq kelajak sari bunyod etilgan",
+    "desc2": "Quyosh energiyasiga asoslangan, ekologik mas’uliyatli materiallar va energiya tejamkor yechimlar bilan yaratilgan uy."
+  },
+  "about": {
+    "title_part1": "Arxitektor binolar va inshootlarni loyihalovchi mutaxassisdir. U chizmalar yaratadi, mijozlar",
+    "title_part2": " bilan ishlaydi va qurilish jarayonini nazorat qiladi. Estetika, funksionallik va xavfsizlikni uyg‘unlashtirish muhim. Ijodkorlik, mas’uliyat va tafsilotlarga e’tibor har doim zarur hisoblanadi"
+  },
+  "contact": {
+  "title": "Bog‘lanish",
+  "description": "Savolingiz bo‘lsa, loyiha rejangiz mavjud bo‘lsa yoki shunchaki barqarorlik haqida suhbatlashmoqchi bo‘lsangiz, bemalol murojaat qiling.",
+  "placeholderName": "To‘liq ism",
+  "placeholderEmail": "Email",
+  "placeholderPhone": "Telefon raqami",
+  "placeholderProject": "Loyiha turi",
+  "placeholderMessage": "Xabaringiz",
+  "submit": "Yuborish",
+  "ChildsRoom": "Bolalar xonasi",
+  "Commercial": "Tijorat",
+  "Bedroom": "Yotoqxona"
+},
+"footer": {
+  "title": "Suhbatlashamiz!",
+  "bookCall": "Qo'ng'iroqni Belgilang",
+  "callUs": "Bizga Qo'ng'iroq Qiling",
+  "email": "Email",
+  "address": "Manzil",
+  "legal": "Huquqiy",
+  "privacy": "Maxfiylik Siyosati",
+  "terms": "Shartlar va Qoidalar",
+  "rights": "Barcha Huquqlar Himoyalangan",
+  "nav": {
+    "about": "Biz Haqimizda",
+    "work": "Bizning Ishlar",
+    "design": "Barqaror Dizayn",
+    "materials": "Materiallar va Innovatsiya"
+  }
+}
+}
