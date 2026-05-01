@@ -22,11 +22,11 @@ const seedAdmin = async () => {
   }
 };
 
-sequelize.sync({ alter: true }).then(async () => {
+sequelize.authenticate().then(async () => {
   await seedAdmin();
   app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);
-    console.log(`DB Name: ${process.env.DB_NAME || 'portfolio.sqlite'}`);
+    console.log(`DB Name: ${process.env.DB_NAME || 'architecture_portfolio'}`);
   });
 }).catch(err => {
   console.error('Unable to connect to the database:', err);
